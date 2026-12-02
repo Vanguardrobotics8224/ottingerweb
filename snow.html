@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ottinger Landscaping</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="main-header">
+        <div class="header-bar">
+            <div class="header-left">
+                <a href="#" class="lang-link active">EN</a>
+                <span class="lang-divider">|</span>
+                <a href="#" class="lang-link">FR</a>
+            </div>
+
+            <div class="header-center">
+                <a href="#" class="logo-link">
+                    <img src="images/logo.jpg" alt="Ottinger Logo">
+                </a>
+            </div>
+
+            <div class="header-right">
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <nav class="nav-drawer" id="navDrawer">
+            <a href="lawnpg.html" class="drawer-link">Lawn Care</a>
+            <a href="#about" class="drawer-link">Hardscaping</a>
+            <a href="snow.html" class="drawer-link">Snow Removal</a>
+			   <a href="#projects" class="drawer-link">Property Clean Up</a>
+            <a href="#reviews" class="drawer-link">Our Equipment</a>
+            <a href="#quote" class="drawer-link highlight">Careers</a>
+        </nav>
+    </header>
+
+     <!-- ================= HERO VIDEO ================= -->
+    <section class="hero-video-section">
+        <video class="hero-video" autoplay muted loop playsinline poster="images/hero-poster.jpg">
+         <source src="images/mainvid.mp4" type="video/mp4">        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+            <h1>Residential Snow removal</h1>
+            <p>services in Pincourt, Ile-Perrot and Terrasse-Vaudrieul</p>
+        </div>
+    </section>
+
+    <!-- ================= 4 DARK GREEN CHECKMARK CIRCLES ================= -->
+    <section class="guarantees-section">
+        <div class="guarantees-four-container">
+            <div class="guarantee-item">
+                <div class="check-circle">&#10003;</div>
+                <h3>60+ Years</h3>
+            </div>
+
+            <div class="guarantee-item">
+                <div class="check-circle">&#10003;</div>
+                <h3>10+ Tractors</h3>
+            </div>
+
+            <div class="guarantee-item">
+                <div class="check-circle">&#10003;</div>
+                <h3>Live Updates on Facebook</h3>
+            </div>
+        </div>
+
+        <!-- Sign Up Today Button -->
+        <div class="quote-btn-wrapper">
+            <a href="index.html#quote" class="free-quote-btn">Sign Up Today</a>
+        </div>
+    </section>
+
+    <!-- ================= TRACTOR PHOTO + SERVICE AREA + WHAT IT ENTAILS ================= -->
+    <section class="snow-info-section" id="snow-details">
+        <div class="snow-info-container">
+            <!-- Photo of a Tractor -->
+            <div class="snow-tractor-photo">
+                <img src="images/l6060.jpg" alt="Commercial snow removal tractor clearing a residential driveway">
+            </div>
+
+            <!-- Brief Description -->
+            <p class="snow-area-intro">
+                We offer reliable snow removal in <strong>Pincourt, Île-Perrot, and Terrasse-Vaudreuil</strong> for residential clients—keeping your driveway clear and safe all winter long.
+            </p>
+
+            <!-- What Our Snow Removal Entails -->
+            <div class="snow-entails-box">
+                <h2>What Our Snow Removal Entails</h2>
+                <ul class="snow-checklist">
+                    <li>Full season coverage (Nov 1st – Mar 30)</li>
+                    <li>Automatic service 5+ cm</li>
+                    <li>Driveway marker</li>
+                    <li>Multiple runs</li>
+                    <li>Facebook updates</li>
+                    <li>Extra pass for you to move your cars</li>
+                    <li>Precision equipment for minimal damage</li>
+                </ul>
+
+                <div class="snow-box-cta">
+                    <a href="index.html#quote" class="free-quote-btn">Sign Up Today</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= GOOGLE-STYLE CLIENT REVIEWS SLIDESHOW ================= -->
+    <section class="reviews-section" id="reviews">
+        <h2 class="section-heading">What Our Clients Say</h2>
+
+        <div class="google-reviews-container">
+            <!-- Review 1 -->
+            <div class="google-review-card active">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #143622;">M</div>
+                        <div>
+                            <div class="g-reviewer-name">Marc-Antoine L.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <span class="g-badge-letter" aria-hidden="true">G</span>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Best snow removal service in Pincourt! The live Facebook updates let us know right when the tractors are coming through, and they always come back for a second pass so we can move our cars."
+                </p>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #1a73e8;">S</div>
+                        <div>
+                            <div class="g-reviewer-name">Sarah &amp; David K.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <span class="g-badge-letter" aria-hidden="true">G</span>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Zero damage to our interlocking driveway thanks to their precision equipment. Reliable 24/7 monitoring through every major storm in Île-Perrot."
+                </p>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #0d652d;">J</div>
+                        <div>
+                            <div class="g-reviewer-name">Jean-François R.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <span class="g-badge-letter" aria-hidden="true">G</span>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Family-owned company that truly cares. Multiple runs during heavy snowfalls and our driveway is always cleared before morning commute."
+                </p>
+            </div>
+        </div>
+
+        <div class="review-dots" id="reviewDots"></div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Company Logo" class="footer-logo">
+                <p>100% Family Owned &amp; Operated Property Maintenance.</p>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <ul class="footer-contact-list">
+                    <li>
+                        <strong>Location:</strong> Pincourt, Île-Perrot &amp; Terrasse-Vaudreuil, QC
+                    </li>
+                    <li>
+                        <strong>Email:</strong> <a href="mailto:info@yourcompany.ca">info@yourcompany.ca</a>
+                    </li>
+                    <li>
+                        <strong>Phone:</strong> <a href="tel:+15145550199">(514) 555-0199</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-cta">
+                <h3>Reserve Your Spot</h3>
+                <a href="index.html#quote" class="free-quote-btn">Sign Up Today</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Your Company Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        /* 1. Mobile Hamburger Menu */
+        const hamburgerBtn = document.getElementById("hamburgerBtn");
+        const navDrawer = document.getElementById("navDrawer");
+
+        if (hamburgerBtn && navDrawer) {
+            hamburgerBtn.addEventListener("click", () => {
+                hamburgerBtn.classList.toggle("active");
+                navDrawer.classList.toggle("open");
+            });
+
+            navDrawer.querySelectorAll("a").forEach(link => {
+                link.addEventListener("click", () => {
+                    hamburgerBtn.classList.remove("active");
+                    navDrawer.classList.remove("open");
+                });
+            });
+        }
+
+        /* 2. Past Projects Auto-Rotating Carousel */
+        const albumTrack = document.getElementById("albumTrack");
+        const albumPrev = document.getElementById("albumPrev");
+        const albumNext = document.getElementById("albumNext");
+
+        if (albumTrack && albumPrev && albumNext) {
+            const getScrollStep = () => {
+                const firstItem = albumTrack.querySelector(".album-item");
+                return firstItem ? firstItem.offsetWidth + 20 : 340;
+            };
+
+            const slideAlbumNext = () => {
+                const maxScroll = albumTrack.scrollWidth - albumTrack.clientWidth;
+                if (albumTrack.scrollLeft >= maxScroll - 5) {
+                    albumTrack.scrollTo({ left: 0, behavior: "smooth" });
+                } else {
+                    albumTrack.scrollBy({ left: getScrollStep(), behavior: "smooth" });
+                }
+            };
+
+            const slideAlbumPrev = () => {
+                if (albumTrack.scrollLeft <= 5) {
+                    albumTrack.scrollTo({ left: albumTrack.scrollWidth, behavior: "smooth" });
+                } else {
+                    albumTrack.scrollBy({ left: -getScrollStep(), behavior: "smooth" });
+                }
+            };
+
+            albumNext.addEventListener("click", slideAlbumNext);
+            albumPrev.addEventListener("click", slideAlbumPrev);
+
+            let albumTimer = setInterval(slideAlbumNext, 3500);
+            const pauseAlbum = () => clearInterval(albumTimer);
+            const resumeAlbum = () => {
+                clearInterval(albumTimer);
+                albumTimer = setInterval(slideAlbumNext, 3500);
+            };
+
+            albumTrack.addEventListener("mouseenter", pauseAlbum);
+            albumTrack.addEventListener("mouseleave", resumeAlbum);
+            albumPrev.addEventListener("mouseenter", pauseAlbum);
+            albumPrev.addEventListener("mouseleave", resumeAlbum);
+            albumNext.addEventListener("mouseenter", pauseAlbum);
+            albumNext.addEventListener("mouseleave", resumeAlbum);
+        }
+
+        /* 3. Auto-Scrolling Google Client Reviews (1 at a time) */
+        const reviewCards = document.querySelectorAll(".google-review-card");
+        const dotsContainer = document.getElementById("reviewDots");
+        let currentReview = 0;
+
+        if (reviewCards.length > 0 && dotsContainer) {
+            reviewCards.forEach((_, index) => {
+                const dot = document.createElement("button");
+                dot.classList.add("review-dot");
+                if (index === 0) dot.classList.add("active");
+                dot.setAttribute("aria-label", `Show review ${index + 1}`);
+                dot.addEventListener("click", () => showReview(index));
+                dotsContainer.appendChild(dot);
+            });
+
+            const dots = document.querySelectorAll(".review-dot");
+
+            function showReview(index) {
+                reviewCards[currentReview].classList.remove("active");
+                dots[currentReview].classList.remove("active");
+
+                currentReview = (index + reviewCards.length) % reviewCards.length;
+
+                reviewCards[currentReview].classList.add("active");
+                dots[currentReview].classList.add("active");
+            }
+
+            let reviewTimer = setInterval(() => showReview(currentReview + 1), 5000);
+            const reviewsContainer = document.querySelector(".google-reviews-container");
+
+            reviewsContainer.addEventListener("mouseenter", () => clearInterval(reviewTimer));
+            reviewsContainer.addEventListener("mouseleave", () => {
+                clearInterval(reviewTimer);
+                reviewTimer = setInterval(() => showReview(currentReview + 1), 5000);
+            });
+        }
+    });
+    </script>
+
+</body>
+</html>

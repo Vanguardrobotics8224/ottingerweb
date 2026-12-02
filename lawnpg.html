@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ottinger Landscaping</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="main-header">
+        <div class="header-bar">
+            <div class="header-left">
+                <a href="#" class="lang-link active">EN</a>
+                <span class="lang-divider">|</span>
+                <a href="#" class="lang-link">FR</a>
+            </div>
+
+            <div class="header-center">
+                <a href="index.html" class="logo-link">
+                    <img src="images/ottingerlogo.jpeg" alt="Ottinger Logo">
+                </a>
+            </div>
+
+            <div class="header-right">
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+     <nav class="nav-drawer" id="navDrawer">
+            <a href="lawnpg.html" class="drawer-link">Lawn Care</a>
+            <a href="#about" class="drawer-link">Hardscaping</a>
+            <a href="snow.html" class="drawer-link">Snow Removal</a>
+			   <a href="#projects" class="drawer-link">Property Clean Up</a>
+            <a href="#reviews" class="drawer-link">Our Equipment</a>
+            <a href="#quote" class="drawer-link highlight">Careers</a>
+        </nav>
+    </header>
+
+    <!-- ================= HERO photo ================= -->
+    <section class="hero-video-section">
+        <video class="hero-photo" autoplay muted loop playsinline poster="images/lawn1.jpg">
+         <source src="images/lawn10.jpg" type="photo">        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+            <h1></h1>
+            <p></p>
+        </div>
+    </section>
+
+	  <!-- 3 Feature Buttons Below Past Projects -->
+    <section class="album-section" id="projects">
+        <div class="feature-btns-row">
+            <a href="" class="free-quote-btn">Commercial Propertys</a>
+            <a href="#storm-updates" class="free-quote-btn">Residential Propertys</a>
+            <a href="#equipment" class="free-quote-btn">Overgrown property work</a>
+        </div>
+    </section>
+	
+    <!-- ================= EVERY MOWING VISIT INCLUDES ================= -->
+    <section class="services-section" id="mowing-includes">
+        <div class="visit-intro-header">
+            <h2 class="section-heading">Every Mowing Visit Includes</h2>
+            <a href="index.html#quote" class="free-quote-btn">Get Your Estimate</a>
+        </div>
+
+        <!-- 4 Sections: Mowing, Trimming, Edging, Clean Up -->
+        <div class="lawn-four-grid">
+            <div class="lawn-service-card">
+                <div class="lawn-card-img">
+                    <img src="images/lawn17.png" alt="Mowing service">
+                </div>
+                <div class="lawn-card-content">
+                    <h3>Mowing</h3>
+                    <p>Your lawn is mowed at the appropriate height for the season and growing condtitions. The grass clippings will be mulched.</p>
+                </div>
+            </div>
+
+            <div class="lawn-service-card">
+                <div class="lawn-card-img">
+                    <img src="images/trim.jpg" alt="Trimming service">
+                </div>
+                <div class="lawn-card-content">
+                    <h3>Trimming</h3>
+                    <p>We trim the areas the mower cannot reach, including around fences, trees, landscaping features and other obsticals.</p>
+                </div>
+            </div>
+
+            <div class="lawn-service-card">
+                <div class="lawn-card-img">
+                    <img src="images/garden1.jpg" alt="Edging service">
+                </div>
+                <div class="lawn-card-content">
+                    <h3>Edging</h3>
+                    <p>Crisp vertical blade edging along interlocking driveways, sidewalks, and walkways to create sharp, clean borders between turf and stone.</p>
+                </div>
+            </div>
+
+            <div class="lawn-service-card">
+                <div class="lawn-card-img">
+                    <img src="images/lawn-cleanup.jpg" alt="Clean up service">
+                </div>
+                <div class="lawn-card-content">
+                    <h3>Clean Up</h3>
+                    <p>Every visit finishes with a complete blow-off of all grass clippings from your driveway, walkways, patios, and front steps, plus latching your gates.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+	    <!-- ================= PAST PROJECTS (AUTO-ROTATING ALBUM) ================= -->
+    <section class="album-section" id="projects">
+        <h2 class="section-heading">Your lawn can look like this!</h2>
+
+        <!-- Arrows positioned completely on the left and right of the photos -->
+        <div class="album-carousel-wrapper">
+            <button class="scroll-btn album-side-btn" id="albumPrev" aria-label="Previous project">&#10094;</button>
+
+            <div class="photo-album-track" id="albumTrack">
+                <div class="album-item">
+                    <img src="images/lawn1.jpg" alt="st louis">
+                </div>
+                <div class="album-item">
+                    <img src="images/lawn3.jpg" alt="trudeau">
+                </div>
+                <div class="album-item">
+                    <img src="images/lawn8.jpg" alt="22nd">
+                </div>
+                <div class="album-item">
+                    <img src="images/lawn10.jpg" alt="moulin">
+                </div>
+                <div class="album-item">
+                    <img src="images/lawn11.jpg" alt="tony">
+                </div>
+					  <div class="album-item">
+                    <img src="images/lawn12.jpg" alt="trudeau">
+                </div>  
+					<div class="album-item">
+                    <img src="images/lawn13.jpg" alt="shop">
+                </div>  
+					<div class="album-item">
+                    <img src="images/lawn16.png" alt="aunait">
+                </div>
+					  <div class="album-item">
+                    <img src="images/lawn15.jpg" alt="...">
+                </div>
+					  <div class="album-item">
+                    <img src="images/lawn18.jpg" alt="moulin">
+                </div>
+					  <div class="album-item">
+                    <img src="images/lawn19.jpg" alt="island">
+                </div>
+					  <div class="album-item">
+                    <img src="images/lawn20.jpg" alt="island2">
+                </div>
+					  <div class="album-item">
+                    <img src="images/lawn22.jpg" alt="suroit">
+                </div>
+					  <div class="album-item">
+                    <img src="images/lawn24.jpg" alt="tony">
+                </div>
+						<div class="album-item">
+                    <img src="images/lawn25.jpg" alt="t.v.">
+                </div>
+						<div class="album-item">
+                    <img src="images/lawn21.jpg" alt="jean-paul">
+                </div>
+						<div class="album-item">
+                    <img src="images/lawn26.jpg" alt="moulin">
+                </div>
+					
+            </div>
+
+            <button class="scroll-btn album-side-btn" id="albumNext" aria-label="Next Lawn">&#10095;</button>
+        </div>
+
+  </section>
+
+    <!-- ================= 3 DARK GREEN CHECKMARK CIRCLES ================= -->
+     <section class="guarantees-section">
+        <div class="guarantees-four-container">
+            <div class="guarantee-item">
+                <div class="check-circle">&#10003;</div>
+                <h3>60+ Years</h3>
+            </div>
+
+            <div class="guarantee-item">
+                <div class="check-circle">&#10003;</div>
+                <h3>Weekly cuts</h3>
+            </div>
+
+            <div class="guarantee-item">
+                <div class="check-circle">&#10003;</div>
+                <h3>4 crews </h3>
+            </div>
+        </div>
+
+        <!-- Sign Up Today Button -->
+        <div class="quote-btn-wrapper">
+            <a href="index.html#quote" class="free-quote-btn">Sign Up Today</a>
+        </div>
+    </section>
+
+    <!-- ================= GOOGLE-STYLE CLIENT REVIEWS SLIDESHOW ================= -->
+    <section class="reviews-section" id="reviews">
+        <h2 class="section-heading">What Our Clients Say</h2>
+
+        <div class="google-reviews-container">
+            <!-- Review 1 -->
+            <div class="google-review-card active">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #143622;">M</div>
+                        <div>
+                            <div class="g-reviewer-name">Marc-Antoine L.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Our lawn has never looked cleaner. They come on the exact same day every week, edge along the interlock, and blow off every single clipping before leaving."
+                </p>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #1a73e8;">S</div>
+                        <div>
+                            <div class="g-reviewer-name">Sarah &amp; David K.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Super dependable family-run crew. Brand new equipment, crisp stripes every week, and very easy to communicate with."
+                </p>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #0d652d;">J</div>
+                        <div>
+                            <div class="g-reviewer-name">Jean-François R.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+
+
+                                  <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Great attention to detail around our garden beds and fences. Definitely recommend them for weekly lawn maintenance."
+                </p>
+            </div>
+        </div>
+
+        <div class="review-dots" id="reviewDots"></div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="images/ottingerlogo.jpeg" alt="ottinger Logo" class="footer-logo">
+                <p>100% Family Owned &amp; Operated Property Maintenance.</p>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <ul class="footer-contact-list">
+                    <li>
+                        <strong>Location:</strong> 40 9e Avenue, Pincourt, Qc, Canada
+                    </li>
+                    <li>
+                        <strong>Email:</strong> <a href="mailto:info@yourcompany.ca">info@ottinger.ca</a>
+                    </li>
+                    <li>
+                        <strong>Phone:</strong> <a href="tel:+15145550199">(514)-425-3799</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-cta">
+                <h3>Ready to Start?</h3>
+                <a href="index.html#quote" class="free-quote-btn">Get Your Estimate</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ottinger Landscaping. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        /* 1. Mobile Hamburger Menu */
+        const hamburgerBtn = document.getElementById("hamburgerBtn");
+        const navDrawer = document.getElementById("navDrawer");
+
+        if (hamburgerBtn && navDrawer) {
+            hamburgerBtn.addEventListener("click", () => {
+                hamburgerBtn.classList.toggle("active");
+                navDrawer.classList.toggle("open");
+            });
+
+            navDrawer.querySelectorAll("a").forEach(link => {
+                link.addEventListener("click", () => {
+                    hamburgerBtn.classList.remove("active");
+                    navDrawer.classList.remove("open");
+                });
+            });
+        }
+
+        /* 2. Auto-Scrolling Google Client Reviews (1 at a time, every 3 seconds) */
+        const reviewCards = document.querySelectorAll(".google-review-card");
+        const dotsContainer = document.getElementById("reviewDots");
+        let currentReview = 0;
+
+        if (reviewCards.length > 0 && dotsContainer) {
+            reviewCards.forEach((_, index) => {
+                const dot = document.createElement("button");
+                dot.classList.add("review-dot");
+                if (index === 0) dot.classList.add("active");
+                dot.setAttribute("aria-label", `Show review ${index + 1}`);
+                dot.addEventListener("click", () => showReview(index));
+                dotsContainer.appendChild(dot);
+            });
+
+            const dots = document.querySelectorAll(".review-dot");
+
+            function showReview(index) {
+                reviewCards[currentReview].classList.remove("active");
+                dots[currentReview].classList.remove("active");
+
+                currentReview = (index + reviewCards.length) % reviewCards.length;
+
+                reviewCards[currentReview].classList.add("active");
+                dots[currentReview].classList.add("active");
+            }
+
+            let reviewTimer = setInterval(() => showReview(currentReview + 1), 3000);
+            const reviewsContainer = document.querySelector(".google-reviews-container");
+
+            reviewsContainer.addEventListener("mouseenter", () => clearInterval(reviewTimer));
+            reviewsContainer.addEventListener("mouseleave", () => {
+                clearInterval(reviewTimer);
+                reviewTimer = setInterval(() => showReview(currentReview + 1), 3000);
+            });
+        }
+    });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ottinger Landscaping</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="main-header">
+        <div class="header-bar">
+            <div class="header-left">
+                <a href="#" class="lang-link active">EN</a>
+                <span class="lang-divider">|</span>
+                <a href="#" class="lang-link">FR</a>
+            </div>
+
+            <div class="header-center">
+                <a href="#" class="logo-link">
+                    <img src="images/logo.jpg" alt="Ottinger Logo">
+                </a>
+            </div>
+
+            <div class="header-right">
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <nav class="nav-drawer" id="navDrawer">
+			   <a href="index.html" class="drawer-link">Home</a>
+            <a href="lawnpg.html" class="drawer-link">Lawn Care</a>
+            <a href="snow.html" class="drawer-link">Snow Removal</a>
+			   <a href="#projects" class="drawer-link">Property Clean Up</a>
+            <a href="#reviews" class="drawer-link">Our Equipment</a>
+            <a href="#quote" class="drawer-link highlight">Careers</a>
+        </nav>
+    </header>
+
+    <!-- ================= HERO VIDEO ================= -->
+    <section class="hero-video-section">
+        <video class="hero-video" autoplay muted loop playsinline poster="images/hero-poster.jpg">
+         <source src="images/mainvid.mp4" type="video/mp4">        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+            <h1>Ottinger Landscaping</h1>
+            <p>Lawn care, garden maintenance and snow removal on the island of Ile Perrot.</p>
+        </div>
+    </section>
+
+    <!-- ================= SERVICES SECTION ================= -->
+    <section class="services-section" id="services">
+        <h2 class="section-heading">Our Services</h2>
+
+        <div class="services-grid">
+            <a href="#quote" class="service-btn-card">
+                <img src="images/lawn1.jpg" alt="Interlocking & Hardscape">
+                <div class="service-card-overlay">
+                    <h3>Lawn Care</h3>
+                </div>
+            </a>
+
+            <a href="#quote" class="service-btn-card">
+                <img src="images/leaf1.jpg" alt="Landscaping & Sod">
+                <div class="service-card-overlay">
+                    <h3>Property clean ups</h3>
+                </div>
+            </a>
+
+            <a href="#quote" class="service-btn-card">
+                <img src="images/snowremoval.jpg" alt="Excavation & Grading">
+                <div class="service-card-overlay">
+                    <h3>Snow Removal</h3>
+                </div>
+            </a>
+
+            <a href="#quote" class="service-btn-card">
+                <img src="images/gardenmain2.jpg" alt="Snow Removal">
+                <div class="service-card-overlay">
+                    <h3>Garden Maintenance</h3>
+                </div>
+            </a>
+        </div>
+
+        <div class="quote-btn-wrapper">
+            <a href="#quote" class="free-quote-btn">Get a Free Quote</a>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT US ================= -->
+    <section class="about-section" id="about">
+        <div class="about-split">
+            <div class="about-text">
+                <h3>About Us</h3>
+                <p>Ottinger Landscaping founded by Rudolf Ottinger in 1958, started with horticulture work, then taken over by his son Harold Ottinger continuing with his specialty stone work and water features. Then taken over by his 2 children Alex and Addison Ottinger. Now Ottinger Landscpaing speiclazes in commercial and residential Lawn care, property maintenance, hardscaping, and snow removal.</p>
+                <p>With over 60 years of expiriance we are ready for any project that you may have.</p>
+                <a href="#quote" class="about-link">Request Your Free Estimate &rarr;</a>
+            </div>
+
+            <div class="about-image">
+                <img src="images/history.jpeg" alt="Harold Ottinger">
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PAST PROJECTS (AUTO-ROTATING ALBUM) ================= -->
+    <section class="album-section" id="projects">
+        <h2 class="section-heading">Our Past Projects</h2>
+
+        <!-- Arrows positioned completely on the left and right of the photos -->
+        <div class="album-carousel-wrapper">
+            <button class="scroll-btn album-side-btn" id="albumPrev" aria-label="Previous project">&#10094;</button>
+
+            <div class="photo-album-track" id="albumTrack">
+                <div class="album-item">
+                    <img src="images/project1.jpg" alt="Interlocking patio installation">
+                </div>
+                <div class="album-item">
+                    <img src="images/project2.jpg" alt="Retaining wall landscaping">
+                </div>
+                <div class="album-item">
+                    <img src="images/project3.jpg" alt="Commercial snow removal">
+                </div>
+                <div class="album-item">
+                    <img src="images/project4.jpg" alt="Backyard sod and grading">
+                </div>
+                <div class="album-item">
+                    <img src="images/project5.jpg" alt="Interlocking driveway and edging">
+                </div>
+					  <div class="album-item">
+                    <img src="images/project6.jpg" alt="Interlocking driveway and edging">
+                </div>  
+					<div class="album-item">
+                    <img src="images/project7.jpg" alt="Interlocking driveway and edging">
+                </div>  
+					<div class="album-item">
+                    <img src="images/project8.jpg" alt="Interlocking driveway and edging">
+                </div>
+					  <div class="album-item">
+                    <img src="images/project9.jpg" alt="Interlocking driveway and edging">
+                </div>
+					  <div class="album-item">
+                    <img src="images/project10.jpg" alt="Interlocking driveway and edging">
+                </div>
+					  <div class="album-item">
+                    <img src="images/project11.jpg" alt="Interlocking driveway and edging">
+                </div>
+					  <div class="album-item">
+                    <img src="images/project12.jpg" alt="Interlocking driveway and edging">
+                </div>
+					  <div class="album-item">
+                    <img src="images/project13.jpg" alt="Interlocking driveway and edging">
+                </div>
+					  <div class="album-item">
+                    <img src="images/project14.jpg" alt="Interlocking driveway and edging">
+                </div>
+					
+            </div>
+
+            <button class="scroll-btn album-side-btn" id="albumNext" aria-label="Next project">&#10095;</button>
+        </div>
+
+        <!-- 3 Feature Buttons Below Past Projects -->
+        <div class="feature-btns-row">
+            <a href="#about" class="free-quote-btn">100% Family Owned</a>
+            <a href="#storm-updates" class="free-quote-btn">Live dispatch Updates</a>
+            <a href="#equipment" class="free-quote-btn">Precision Equipment</a>
+        </div>
+    </section>
+
+    <!-- ================= GOOGLE-STYLE CLIENT REVIEWS SLIDESHOW ================= -->
+    <section class="reviews-section" id="reviews">
+        <h2 class="section-heading">What Our Clients Say</h2>
+
+        <div class="google-reviews-container">
+            <!-- Review 1 -->
+            <div class="google-review-card active">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #143622;">S</div>
+                        <div>
+                            <div class="g-reviewer-name">Shauneen Mc. N.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <!-- Google G Icon -->
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "We have been using Ottinger services for 10 years and the homeowners before us even longer. We have always had incredible snow removal service. Never had to call once!!"
+                </p>
+            </div>
+
+            <!-- Review 1 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #1a73e8;">A</div>
+                        <div>
+                            <div class="g-reviewer-name">Andrew C.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+					 <p class="g-review-text">
+						 "Excellent, well managed company! I’ve had a snow contract with them for many years and never had any issues. My driveway is spotless, even after the most recent snow storm. I highly recommend their services!"
+						 </p>
+					</div>
+			              <!-- Review 2 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #143622;">J</div>
+                        <div>
+                            <div class="g-reviewer-name">Juls007 B.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "We live in ile-Perrot and have been clients for 4 consecutive years. Outstanding service by a mature and dedicated driver. He goes above and beyond and we appreciate it very much. I would like to add that the drivers can only do so much if people don't move their vehicles or wait extended time to do so. The obstacles are there but he's always in great spirits 🙂"
+                </p>
+            </div>
+            <!-- Review 2 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #1a73e8;">N</div>
+                        <div>
+                            <div class="g-reviewer-name">Nitya N.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "As residents of Ile Perrot we are very satisfied with Ottingers snow removal service. On our second season with them, I asked if they could come back out to remark the designated snow removal area according to our contract. Louise and her team happily obliged and Cedric was at the house minutes later to do the job. He was professional and courteous. Thank you Ottinger for your services coming up this winter. We wish you a successful season and stay safe.
+"
+                </p>
+            </div>
+            <!-- Review 2 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #143622;">A</div>
+                        <div>
+                            <div class="g-reviewer-name">Alyssa A.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Big shout out to the Ottinger team! The service that was given for this snow storm was absolutely amazing! In general we have used Ottinger snow removal for the past 5 years and have had amazing service every year!
+THANK YOU!!"
+                </p>
+            </div>
+            <!-- Review 2 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #1a73e8;">J</div>
+                        <div>
+                            <div class="g-reviewer-name">Jessica W.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Such an amazing company! We've been using Ottinger landscaping since we moved to pincourt and have never been disappointed.
+I must admit with the last snow storm I was throughly impressed. They passed multiple times and posted updates regularly on their Facebook page. I doubt they even got a break trying to keep up with the snowfall.
+Great job guys! Keep up the good work!"
+                </p>
+            </div>
+            <!-- Review 2 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #143622;">R</div>
+                        <div>
+                            <div class="g-reviewer-name">Regina P.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Thank you very much for the excellent service.The driver who works down Rousseau a thumbs up.Hope to see this driver again next year.My husband and I are so so happy with Ottinger"
+                </p>
+            </div>
+            <!-- Review 2 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #1a73e8;">M</div>
+                        <div>
+                            <div class="g-reviewer-name">Melanie C.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Great company! They always come early to make sure the end of the driveway is done so you can get out for work, and the whole thing is always done by the time you’re home. Great experience with them!"
+                </p>
+            </div>
+            <!-- Review 2 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #143622;">S</div>
+                        <div>
+                            <div class="g-reviewer-name">Shak R.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Great snow removal and lawn care. Highly recommended with their professional courtesy and value for their clients. Regardless of the weather, they are always there for you when you need them the most."
+                </p>
+            </div>
+            <!-- Review 2 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #1a73e8;">J</div>
+                        <div>
+                            <div class="g-reviewer-name">Jaime V.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "I started using them, this year, impecable service, even after these 2 subsequent storms, highly recommended, good service"
+                </p>
+            </div>
+            <!-- Review 2 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #143622;">S</div>
+                        <div>
+                            <div class="g-reviewer-name">Scott Handy</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Honestly these guys are the best there is for snow removal... period"
+                </p>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #1a73e8;">C</div>
+                        <div>
+                            <div class="g-reviewer-name">Carrie M.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "Absolutely briliant job on the driveway today thankk you so much"
+                </p>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="google-review-card">
+                <div class="g-review-header">
+                    <div class="g-reviewer-info">
+                        <div class="g-avatar" style="background-color: #0d652d;">D</div>
+                        <div>
+                            <div class="g-reviewer-name">Dave P.</div>
+                            <div class="g-review-meta">Verified Google Review</div>
+                        </div>
+                    </div>
+                    <svg class="g-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                        <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+                        <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14Z"/>
+                        <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+                    </svg>
+                </div>
+
+                <div class="g-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                <p class="g-review-text">
+                    "We have used Ottinger for many years and are always impressed by their work ethic. During a storm the driveway is always plowed before I wake up ! I very highly recommend them ! You won't be disappointed."
+                </p>
+            </div>
+        </div>
+
+        <div class="review-dots" id="reviewDots"></div>
+    </section>
+
+	    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer" id="contact">
+        <div class="footer-container">
+            <!-- Left: Logo -->
+            <div class="footer-left">
+                <a href="index.html">
+                    <img src="photos/logo.png" alt="Ottinger Landscaping Logo" class="footer-logo">
+                </a>
+            </div>
+
+            <!-- Middle: Company Name + Contact Info -->
+            <div class="footer-center">
+                <h2 class="footer-brand-title">Paysagiste Ottinger Landscaping</h2>
+                <div class="footer-contact-details">
+                    <p><a href="tel:+15145550199">(514)-425-3799</a></p>
+                    <p>40 9e Avenue, Pincourt, QC</p>
+                    <p><a href="mailto:info@ottingerlandscaping.ca">info@ottinger.ca</a></p>
+                </div>
+            </div>
+
+            <!-- Right Spacer (keeps middle block perfectly centered on desktop) -->
+            <div class="footer-right"></div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ottinger Landscaping. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        /* 1. Mobile Hamburger Menu */
+        const hamburgerBtn = document.getElementById("hamburgerBtn");
+        const navDrawer = document.getElementById("navDrawer");
+
+        if (hamburgerBtn && navDrawer) {
+            hamburgerBtn.addEventListener("click", () => {
+                hamburgerBtn.classList.toggle("active");
+                navDrawer.classList.toggle("open");
+            });
+
+            navDrawer.querySelectorAll("a").forEach(link => {
+                link.addEventListener("click", () => {
+                    hamburgerBtn.classList.remove("active");
+                    navDrawer.classList.remove("open");
+                });
+            });
+        }
+
+        /* 2. Past Projects Auto-Rotating Carousel */
+        const albumTrack = document.getElementById("albumTrack");
+        const albumPrev = document.getElementById("albumPrev");
+        const albumNext = document.getElementById("albumNext");
+
+        if (albumTrack && albumPrev && albumNext) {
+            const getScrollStep = () => {
+                const firstItem = albumTrack.querySelector(".album-item");
+                return firstItem ? firstItem.offsetWidth + 20 : 340;
+            };
+
+            const slideAlbumNext = () => {
+                const maxScroll = albumTrack.scrollWidth - albumTrack.clientWidth;
+                if (albumTrack.scrollLeft >= maxScroll - 5) {
+                    albumTrack.scrollTo({ left: 0, behavior: "smooth" });
+                } else {
+                    albumTrack.scrollBy({ left: getScrollStep(), behavior: "smooth" });
+                }
+            };
+
+            const slideAlbumPrev = () => {
+                if (albumTrack.scrollLeft <= 5) {
+                    albumTrack.scrollTo({ left: albumTrack.scrollWidth, behavior: "smooth" });
+                } else {
+                    albumTrack.scrollBy({ left: -getScrollStep(), behavior: "smooth" });
+                }
+            };
+
+            albumNext.addEventListener("click", slideAlbumNext);
+            albumPrev.addEventListener("click", slideAlbumPrev);
+
+            let albumTimer = setInterval(slideAlbumNext, 3500);
+            const pauseAlbum = () => clearInterval(albumTimer);
+            const resumeAlbum = () => {
+                clearInterval(albumTimer);
+                albumTimer = setInterval(slideAlbumNext, 3500);
+            };
+
+            albumTrack.addEventListener("mouseenter", pauseAlbum);
+            albumTrack.addEventListener("mouseleave", resumeAlbum);
+            albumPrev.addEventListener("mouseenter", pauseAlbum);
+            albumPrev.addEventListener("mouseleave", resumeAlbum);
+            albumNext.addEventListener("mouseenter", pauseAlbum);
+            albumNext.addEventListener("mouseleave", resumeAlbum);
+        }
+
+        /* 3. Auto-Scrolling Google Client Reviews (1 at a time) */
+        const reviewCards = document.querySelectorAll(".google-review-card");
+        const dotsContainer = document.getElementById("reviewDots");
+        let currentReview = 0;
+
+        if (reviewCards.length > 0 && dotsContainer) {
+            reviewCards.forEach((_, index) => {
+                const dot = document.createElement("button");
+                dot.classList.add("review-dot");
+                if (index === 0) dot.classList.add("active");
+                dot.setAttribute("aria-label", `Show review ${index + 1}`);
+                dot.addEventListener("click", () => showReview(index));
+                dotsContainer.appendChild(dot);
+            });
+
+            const dots = document.querySelectorAll(".review-dot");
+
+            function showReview(index) {
+                reviewCards[currentReview].classList.remove("active");
+                dots[currentReview].classList.remove("active");
+
+                currentReview = (index + reviewCards.length) % reviewCards.length;
+
+                reviewCards[currentReview].classList.add("active");
+                dots[currentReview].classList.add("active");
+            }
+
+            let reviewTimer = setInterval(() => showReview(currentReview + 1), 5000);
+            const reviewsContainer = document.querySelector(".google-reviews-container");
+
+            reviewsContainer.addEventListener("mouseenter", () => clearInterval(reviewTimer));
+            reviewsContainer.addEventListener("mouseleave", () => {
+                clearInterval(reviewTimer);
+                reviewTimer = setInterval(() => showReview(currentReview + 1), 5000);
+            });
+        }
+    });
+    </script>
+
+</body>
+</html>
